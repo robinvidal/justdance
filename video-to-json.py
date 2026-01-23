@@ -4,8 +4,8 @@ import json
 import os
 
 # --- CONFIGURATION ---
-VIDEO_INPUT = 'VIDEOS/danse_goat.mkv'
-JSON_OUTPUT = 'JSON/danse_goat.json'
+VIDEO_INPUT = 'VIDEOS/SHAPE_OF_YOU.mp4'
+JSON_OUTPUT = 'JSON/shape_of_you.json'
 
 print(f"Traitement de la vidéo : {VIDEO_INPUT}...")
 

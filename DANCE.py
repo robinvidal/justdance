@@ -5,12 +5,12 @@ import json
 import time
 
 # --- CONFIGURATION ---
-VIDEO_FILE = 'VIDEOS/danse_goat.mkv'
-JSON_FILE = 'JSON/danse_goat.json'
+VIDEO_FILE = 'VIDEOS/SHAPE_OF_YOU.mp4'
+JSON_FILE = 'JSON/shape_of_you.json'
 TARGET_WIDTH = 640
 
 # Vitesse de la vidéo
-VITESSE_VIDEO = 3.0
+VITESSE_VIDEO = 1.0
 
 # Seuils de précision (Angles)
 THRES_GOOD = 0.85 

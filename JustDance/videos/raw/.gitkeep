@@ -1,0 +1,4 @@
+# Place tes vidéos de danse ici pour les prétraiter
+# Formats supportés: .mp4, .avi, .mov, .mkv, .webm
+# 
+# Ensuite lance: python tools/preprocess_videos.py

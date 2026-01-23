@@ -1,3 +1,8 @@
+# JustDance - README principal
+Pour utiliser le jeu voir le Readme.md du dossier JustDance. [lien vers ce Readme](./JustDance/README.md)
+
+
+# JustDance - test et outils divers
 Pour jouer il faut soit utiliser les vidéos actuelles et simplement lancer le fichier DANCE.py.
 Soit on peut autrement importer une vidéo via video-to-json.py. Cela extrait le squelette humain de la vidéo via mediapipe (bibliothèque Google).
 

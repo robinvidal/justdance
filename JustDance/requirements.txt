@@ -1,0 +1,11 @@
+# Just Dance AI - Dépendances Python
+# Installation: pip install -r requirements.txt
+
+# Core - Requis
+mediapipe==0.10.9
+protobuf==3.20.3
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Audio - Optionnel (le jeu fonctionne sans)
+pygame>=2.5.0
